@@ -1,0 +1,58 @@
+body {
+    background-color: rgb(155, 204, 246);
+    display: flex;
+    flex-direction: column;  /* Organiza os elementos em coluna */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;   /* Centraliza verticalmente */
+    height: 100vh;  /* altura total da tela */
+}
+
+
+#contatos {    /* H1 */
+    color : rgb(12, 5, 5);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0px;
+}
+
+
+#contatos-lista {    /* ul lista */ 
+    display: flex;
+    flex-direction: column; /* organiza os itens em coluna */
+    font-family: 'Courier New', Courier, monospace;
+    list-style-type: none;
+    width: 400px;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+    overflow-y: scroll;
+    border-radius: 3px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); 
+    padding: 2px;   
+}    
+
+#contatos-lista li {   /* cada contato */
+    padding: 10px;
+    border-bottom: 1px solid rgb(207, 156, 156);
+    display: flex;
+    flex-direction: row; /* organiza os itens em linha */
+    align-items: center; /* alinha os itens verticalmente */
+    
+}
+
+.fotoContato {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 5px;
+    
+} 
+
+.nome {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin: 0px 50px 0px 5px;
+}
+
+.email {
+    margin: 0px 50px 30px 5px;
+    font-size: 17px;
+}
